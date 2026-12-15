@@ -20,7 +20,7 @@
     "dockbar": "1.0.0",
     "koa": "3.2.1",
     "quasar": "2.32.2",
-    "vue": "3.5.40",
+    "vue": "3.5.46",
     "vue-router": "5.2.0",
     "zhypage": "file:"
   },
